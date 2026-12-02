@@ -59,7 +59,7 @@ is a peer dependency. On npm: [biskit-icons](https://www.npmjs.com/package/biski
 ```
 
 An `<img>` cannot take a colour from CSS: it draws black. For coloured icons inline the SVG or use the sprite.
-Pin a release in production: `https://cdn.jsdelivr.net/gh/alekseevnn/biskit-icons@1.2.0/icons/search.svg`.
+Pin a release in production: `https://cdn.jsdelivr.net/gh/alekseevnn/biskit-icons@1.2.1/icons/search.svg`.
 
 ### Sprite
 
