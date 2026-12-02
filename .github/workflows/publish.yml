@@ -14,17 +14,27 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      HAS_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          registry-url: https://registry.npmjs.org
       - run: npm install -g npm@latest
       - name: Skip a version that is already on npm
         id: check
         run: |
           V=$(node -p "require('./package.json').version")
           if npm view "biskit-icons@$V" version >/dev/null 2>&1; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "biskit-icons@$V is already published"; fi
-      - if: steps.check.outputs.skip != 'true'
+      # With an NPM_TOKEN secret (only for the very first version, before a trusted publisher can exist) the token
+      # is used; without it npm signs in through OIDC (Trusted Publishing). Delete the secret once the first
+      # version is out.
+      - if: steps.check.outputs.skip != 'true' && env.HAS_TOKEN == 'true'
+        run: |
+          npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
+          npm publish --access public
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - if: steps.check.outputs.skip != 'true' && env.HAS_TOKEN != 'true'
         run: npm publish --access public
