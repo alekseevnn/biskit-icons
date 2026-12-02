@@ -1,0 +1,48 @@
+{
+  "name": "@biskit/icons",
+  "version": "1.2.0",
+  "description": "Biskit icons: 1,360 line icons on a 24 px grid as SVG files, React components, a sprite and JSON.",
+  "license": "MIT",
+  "author": "Nick Alekseev (https://alekseevn.com)",
+  "homepage": "https://biskit.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alekseevnn/biskit-icons.git"
+  },
+  "bugs": "https://github.com/alekseevnn/biskit-icons/issues",
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "icon-set",
+    "line-icons",
+    "ui",
+    "biskit",
+    "mcp"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "icons",
+    "icons.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./icons.json": "./dist/icons.json",
+    "./meta": "./icons.json",
+    "./sprite.svg": "./dist/sprite.svg",
+    "./icons/*": "./icons/*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
