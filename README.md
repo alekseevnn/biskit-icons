@@ -36,11 +36,11 @@ stroke, and copy it as SVG or as a component for React, Vue, Svelte, Angular and
 ### React
 
 ```bash
-npm i github:alekseevnn/biskit-icons
+npm i biskit-icons
 ```
 
 ```jsx
-import { SearchIcon, ArrowRightIcon } from '@biskit/icons';
+import { SearchIcon, ArrowRightIcon } from 'biskit-icons';
 
 <SearchIcon />                      // 24 px, currentColor
 <SearchIcon size={16} />            // the stroke scales with the size: 1 px at 16
@@ -50,7 +50,7 @@ import { SearchIcon, ArrowRightIcon } from '@biskit/icons';
 ```
 
 One named export per icon (`<Name>Icon`, tree-shakable ESM, types included), no dependencies; `react` >= 18
-is a peer dependency. The package installs straight from this repository; it is not on the npm registry yet.
+is a peer dependency. On npm: [biskit-icons](https://www.npmjs.com/package/biskit-icons).
 
 ### From a CDN
 
@@ -93,7 +93,7 @@ is a component named as it is here.
 |---|---|
 | `icons/<name>.svg` | 1,360 icons, 24 × 24, stroke 1.5, round caps and joins, `currentColor` |
 | `icons.json` | Name, category, tags, description and former names (`aliases`) of every icon |
-| `dist/react/` | The React components (`@biskit/icons`) |
+| `dist/react/` | The React components (`biskit-icons`) |
 | `dist/sprite.svg` | All icons as symbols |
 | `dist/icons.json` | Iconify-style `{ name: { body } }` for your own tooling |
 

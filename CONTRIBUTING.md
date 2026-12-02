@@ -12,7 +12,7 @@ What works:
   a detail that closes up at 16 px, uneven optical weight next to its neighbours, a wrong tag or category.
 - **Names and tags:** if a search did not find an icon that exists, tell us the words you typed. They go
   into the search vocabulary.
-- **Docs and packaging:** a broken link, an unclear line in the README, a problem importing `@biskit/icons`:
+- **Docs and packaging:** a broken link, an unclear line in the README, a problem importing `biskit-icons`:
   open an issue and it is fixed at the source.
 
 The drawing rules every icon follows are in the README ("Rules of the set").
