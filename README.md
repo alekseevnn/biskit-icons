@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://biskit.design/icons"><b>Browse and search</b></a> ·
   <a href="https://biskit.design/docs/website">Docs</a> ·
+  <a href="https://www.figma.com/community/file/1709750512787180611">Figma file</a> ·
   <a href="https://biskit.design/docs/mcp">MCP for coding agents</a> ·
   <a href="https://biskit.design/request">Request an icon</a>
 </p>
@@ -80,6 +81,11 @@ claude mcp add --transport http biskit https://biskit.design/mcp --header "Autho
 
 Tools: `search_icons` (by name, tag or meaning), `list_icons` (a category, a page at a time), `get_icon`
 (SVG at any size).
+
+### Figma
+
+The same 1,360 Line icons are a free file on [Figma Community](https://www.figma.com/community/file/1709750512787180611): make your own copy, and every icon
+is a component named as it is here.
 
 ## What is in here
 
