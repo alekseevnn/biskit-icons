@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alekseevnn/biskit",
+  "title": "Biskit Icons",
+  "description": "Search 1,360 MIT line icons by meaning and get their SVG, ready to paste into code.",
+  "websiteUrl": "https://biskit.design",
+  "repository": {
+    "url": "https://github.com/alekseevnn/biskit-icons",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biskit.design/mcp"
+    }
+  ]
+}
