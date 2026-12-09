@@ -54,6 +54,7 @@ export declare const ArrowBarDownRightIcon: BiskitIcon;
 export declare const ArrowBarDownIcon: BiskitIcon;
 export declare const ArrowBarLeftIcon: BiskitIcon;
 export declare const ArrowBarRightIcon: BiskitIcon;
+export declare const ArrowBarUpRightIcon: BiskitIcon;
 export declare const ArrowBarUpIcon: BiskitIcon;
 export declare const ArrowDownCircleIcon: BiskitIcon;
 export declare const ArrowDownLeftCircleIcon: BiskitIcon;

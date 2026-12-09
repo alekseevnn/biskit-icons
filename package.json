@@ -1,7 +1,7 @@
 {
   "name": "biskit-icons",
-  "version": "1.2.3",
-  "description": "Biskit icons: 1,360 line icons on a 24 px grid as SVG files, React components, a sprite and JSON.",
+  "version": "1.2.4",
+  "description": "Biskit icons: 1,361 line icons on a 24 px grid as SVG files, React components, a sprite and JSON.",
   "license": "MIT",
   "author": "Nikita Alekseiev (https://alekseevn.com)",
   "homepage": "https://biskit.design",

@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://biskit.design"><img src=".github/cover.png" alt="Biskit: 1,360 icons on a 24 px grid" width="100%"></a>
+  <a href="https://biskit.design"><img src=".github/cover.png" alt="Biskit: 1,361 icons on a 24 px grid" width="100%"></a>
 </p>
 
 <h1 align="center">Biskit icons</h1>
 
-<p align="center"><b>1,360 line icons on one 24 px grid, with a 1.5 px stroke. Free under MIT.</b></p>
+<p align="center"><b>1,361 line icons on one 24 px grid, with a 1.5 px stroke. Free under MIT.</b></p>
 
 <p align="center">
   <a href="https://biskit.design/icons"><b>Browse and search</b></a> ·
@@ -59,7 +59,7 @@ is a peer dependency. On npm: [biskit-icons](https://www.npmjs.com/package/biski
 ```
 
 An `<img>` cannot take a colour from CSS: it draws black. For coloured icons inline the SVG or use the sprite.
-Pin a release in production: `https://cdn.jsdelivr.net/npm/biskit-icons@1.2.3/icons/search.svg`.
+Pin a release in production: `https://cdn.jsdelivr.net/npm/biskit-icons@1.2.4/icons/search.svg`.
 
 ### Sprite
 
@@ -84,14 +84,14 @@ Tools: `search_icons` (by name, tag or meaning), `list_icons` (a category, a pag
 
 ### Figma
 
-The same 1,360 Line icons are a free file on [Figma Community](https://www.figma.com/community/file/1709750512787180611): make your own copy, and every icon
+The same 1,361 Line icons are a free file on [Figma Community](https://www.figma.com/community/file/1709750512787180611): make your own copy, and every icon
 is a component named as it is here.
 
 ## What is in here
 
 | Path | What |
 |---|---|
-| `icons/<name>.svg` | 1,360 icons, 24 × 24, stroke 1.5, round caps and joins, `currentColor` |
+| `icons/<name>.svg` | 1,361 icons, 24 × 24, stroke 1.5, round caps and joins, `currentColor` |
 | `icons.json` | Name, category, tags, description and former names (`aliases`) of every icon |
 | `dist/react/` | The React components (`biskit-icons`) |
 | `dist/sprite.svg` | All icons as symbols |
@@ -111,7 +111,7 @@ is a component named as it is here.
 | Category | Icons | Category | Icons |
 |---|---|---|---|
 | [AI](https://biskit.design/icons/ai) | 39 | [Health & Science](https://biskit.design/icons/health-science) | 18 |
-| [Arrows](https://biskit.design/icons/arrows) | 112 | [Home & Tools](https://biskit.design/icons/home-tools) | 33 |
+| [Arrows](https://biskit.design/icons/arrows) | 113 | [Home & Tools](https://biskit.design/icons/home-tools) | 33 |
 | [Awards](https://biskit.design/icons/awards) | 11 | [Media](https://biskit.design/icons/media) | 107 |
 | [Charts & Data](https://biskit.design/icons/charts-data) | 28 | [Nature & Space](https://biskit.design/icons/nature-space) | 22 |
 | [Communication](https://biskit.design/icons/communication) | 84 | [Navigation & Places](https://biskit.design/icons/navigation-places) | 45 |

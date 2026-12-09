@@ -1,5 +1,5 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "grid": 24,
  "stroke": 1.5,
  "categories": [
@@ -658,6 +658,21 @@
     "end"
    ],
    "description": "Up arrow from a line"
+  },
+  "arrow-bar-up-right": {
+   "category": "Arrows",
+   "tags": [
+    "sent",
+    "outgoing",
+    "arrow up right",
+    "outbound",
+    "upload",
+    "send"
+   ],
+   "description": "Diagonal up-right arrow from a line",
+   "aliases": [
+    "sent"
+   ]
   },
   "arrow-down": {
    "category": "Arrows",
